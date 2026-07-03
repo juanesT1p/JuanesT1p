@@ -1,16 +1,64 @@
-## Hi there 👋
+# 👋 Hi, I'm Juan Esteban Pineda Torres
 
-<!--
-**juanesT1p/JuanesT1p** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering student with a strong interest in backend development, software architecture, and process automation. I enjoy building scalable applications, solving real-world problems, and continuously learning new technologies.
 
-Here are some ideas to get you started:
+I completed my professional internship at **Banco de Bogotá**, where I contributed to digital transformation initiatives by developing automation solutions and data-driven tools using the Microsoft Power Platform.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Tech Stack
+
+### Backend
+
+* Java
+* Spring Boot
+* Python
+* Flask
+* REST APIs
+
+### Frontend
+
+* React
+* TypeScript
+* JavaScript
+* HTML
+* CSS
+
+### Databases
+
+* PostgreSQL
+* SQL
+* Dataverse
+
+### Automation & Microsoft 365
+
+* Power Automate
+* Power Apps
+* SharePoint
+* Power BI
+* Selenium
+* n8n
+
+### Tools
+
+* Git
+* GitHub
+* Docker
+* Linux
+
+## 🎯 Current Focus
+
+* Backend Development
+* Software Engineering
+* Cloud Technologies
+* Artificial Intelligence
+* Scalable Systems
+* Clean Architecture
+
+## 📫 Contact
+
+📧 **Email:** [jept2406@gmail.com](mailto:jept2406@gmail.com)
+
+💼 **LinkedIn:**
+https://www.linkedin.com/in/juan-esteban-pineda-torres-504327329
+
+💻 **GitHub:**
+https://github.com/juanesT1p
